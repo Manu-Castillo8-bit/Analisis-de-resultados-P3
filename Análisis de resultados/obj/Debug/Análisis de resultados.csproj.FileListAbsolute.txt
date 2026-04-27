@@ -1,0 +1,11 @@
+C:\Users\User\Desktop\Análisis de resultados\Análisis de resultados\bin\Debug\Análisis de resultados.exe.config
+C:\Users\User\Desktop\Análisis de resultados\Análisis de resultados\bin\Debug\Análisis de resultados.exe
+C:\Users\User\Desktop\Análisis de resultados\Análisis de resultados\bin\Debug\Análisis de resultados.pdb
+C:\Users\User\Desktop\Análisis de resultados\Análisis de resultados\obj\Debug\Análisis de resultados.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Análisis de resultados\Análisis de resultados\obj\Debug\Análisis_de_resultados.Form1.resources
+C:\Users\User\Desktop\Análisis de resultados\Análisis de resultados\obj\Debug\Análisis_de_resultados.Form2.resources
+C:\Users\User\Desktop\Análisis de resultados\Análisis de resultados\obj\Debug\Análisis_de_resultados.Properties.Resources.resources
+C:\Users\User\Desktop\Análisis de resultados\Análisis de resultados\obj\Debug\Análisis de resultados.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Análisis de resultados\Análisis de resultados\obj\Debug\Análisis de resultados.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Análisis de resultados\Análisis de resultados\obj\Debug\Análisis de resultados.exe
+C:\Users\User\Desktop\Análisis de resultados\Análisis de resultados\obj\Debug\Análisis de resultados.pdb
